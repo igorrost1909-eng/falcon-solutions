@@ -1,0 +1,14 @@
+{
+  "name": "Falcon Solutions",
+  "short_name": "Falcon",
+  "description": "Автоматизация бизнес-процессов и ИИ-системы для B2B",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050b18",
+  "theme_color": "#050b18",
+  "lang": "ru",
+  "icons": [
+    { "src": "/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
